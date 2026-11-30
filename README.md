@@ -20,7 +20,7 @@ Curieux d'aujourd'hui, informaticien de demain !
 - Je m'intéresse particulièrement à la cybersécurité et à la protection des données. 🔐
 - Je développe progressivement mes compétences à travers mes cours et mes projets personnels. 🌱
 - J'aime découvrir de nouvelles technologies et comprendre leur fonctionnement. ⚙️
-- Mon objectif : continuer à apprendre et à construire des projets concrets. 🎯
+- Mon objectif : continuer à apprendre et à construire des projets. 🎯
 
 ---
 
@@ -43,7 +43,6 @@ Curieux d'aujourd'hui, informaticien de demain !
 **Réseaux & cybersécurité 🌐**
 
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersécurité-2E8B57?style=for-the-badge&logo=security&logoColor=white)
 
 ---
 
@@ -51,9 +50,7 @@ Curieux d'aujourd'hui, informaticien de demain !
 
 - BTS SIO : développement, systèmes et réseaux. 🎓
 - Cisco Networking Academy : initiation à la cybersécurité et aux principes de sécurité informatique. 🔐
-- Docker : découverte de la conteneurisation et manipulation d'environnements. 🐳
 - Développement web : HTML, CSS et JavaScript. 💻
-- Bases de données : découverte de SQL et des injections SQL dans un cadre pédagogique. 🗄️
 
 ---
 
@@ -61,10 +58,9 @@ Curieux d'aujourd'hui, informaticien de demain !
 
 Projets réalisés dans le cadre de mon BTS SIO et de mon apprentissage personnel. 🚧
 
-- **Portfolio personnel** — Création d'un site web en HTML, CSS et JavaScript. 🌐
+- **Portfolio personnel** — Création d'un site web en HTML, CSS et JavaScript. 🌐 (en cours)
 - **Projets Docker** — Travaux pratiques et découverte de la conteneurisation. 🐳
 - **Cybersécurité** — Exercices et apprentissages autour de la sécurité informatique avec Cisco Networking Academy. 🔐
-- **Bases de données** — Travaux pratiques autour de SQL et de la sécurité des bases de données. 🗄️
 
 ---
 
@@ -72,6 +68,6 @@ Projets réalisés dans le cadre de mon BTS SIO et de mon apprentissage personne
 
 *Merci d'avoir visité mon profil ;)*
 
-***Ce README sera modifié toutes les semaines ou tous les mois.***
+***Ce README sera modifié plusieurs fois dans les semaines ou les mois.***
 
 </div>
